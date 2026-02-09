@@ -17,7 +17,7 @@ ENV WG_PUBLIC_SPOKE_KEYS=""
 
 # This is used when WG_TYPE=spoke
 ENV WG_PUBLIC_HUB_KEY=""
-ENV WG_ADDRESS="10.200.0.16/24"
+ENV WG_ADDRESS="10.200.0.65/24"
 
 COPY ./run.sh .
 

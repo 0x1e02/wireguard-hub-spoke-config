@@ -11,7 +11,7 @@ Volume=./data:/etc/wireguard:Z
 
 ##### Configuration #####
 Environment=WG_TYPE=spoke
-Environment=WG_ADDRESS=10.200.0.16/24
+Environment=WG_ADDRESS=10.200.0.8/24
 # Environment=WG_PUBLIC_HUB_KEY=
 
 [Service]
