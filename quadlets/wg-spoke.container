@@ -1,0 +1,23 @@
+[Unit]
+Description=Wireguard spoke peer in a hub and spoke configuration
+
+[Container]
+Image=wireguard
+ContainerName=wg-spoke
+AddCapability=NET_ADMIN
+
+##### Persistence #####
+Volume=./data:/etc/wireguard:Z
+
+##### Configuration #####
+Environment=WG_TYPE=spoke
+Environment=WG_ADDRESS=10.200.0.16/24
+# Environment=WG_PUBLIC_HUB_KEY=
+
+[Service]
+Type=simple
+User=appuser
+Group=appuser
+
+[Install]
+WantedBy=multi-user.target
